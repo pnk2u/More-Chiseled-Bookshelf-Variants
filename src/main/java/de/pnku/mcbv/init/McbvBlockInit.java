@@ -9,7 +9,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.ArrayList;
@@ -24,10 +24,10 @@ public class McbvBlockInit {
     public static final MoreChiseledBookShelfBlock PALE_OAK_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.QUARTZ, "pale_oak");
     public static final MoreChiseledBookShelfBlock POPLAR_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.COLOR_LIGHT_GRAY, "poplar");
     public static final MoreChiseledBookShelfBlock MANGROVE_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.COLOR_RED, "mangrove");
-    public static final MoreChiseledBookShelfBlock CHERRY_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.TERRACOTTA_WHITE, SoundType.CHERRY_WOOD, "cherry");
-    public static final MoreChiseledBookShelfBlock BAMBOO_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.COLOR_YELLOW, SoundType.BAMBOO_WOOD, "bamboo");
-    public static final MoreChiseledBookShelfBlock CRIMSON_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.CRIMSON_STEM, SoundType.NETHER_WOOD, "crimson");
-    public static final MoreChiseledBookShelfBlock WARPED_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.WARPED_STEM, SoundType.NETHER_WOOD, "warped");
+    public static final MoreChiseledBookShelfBlock CHERRY_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.TERRACOTTA_WHITE, BlockSoundSets.CHERRY_WOOD, "cherry");
+    public static final MoreChiseledBookShelfBlock BAMBOO_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.COLOR_YELLOW, BlockSoundSets.BAMBOO_WOOD, "bamboo");
+    public static final MoreChiseledBookShelfBlock CRIMSON_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.CRIMSON_STEM, BlockSoundSets.NETHER_WOOD, "crimson");
+    public static final MoreChiseledBookShelfBlock WARPED_CHISELED_BOOKSHELF = new MoreChiseledBookShelfBlock(MapColor.WARPED_STEM, BlockSoundSets.NETHER_WOOD, "warped");
 
 
     public static final List<Block> more_chiseled_bookshelves = new ArrayList<>();
