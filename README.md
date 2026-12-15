@@ -61,16 +61,14 @@
 ### Versions
 <a name="most-recent-version"></a>
 <!--CHANGELOG:START-->
-<a name="1.8.2"></a>
-#### 1.8.2[*](#footnote-*):
-- `26.3`:
-  - Fix _Chiseled Bookshelf_ variants dropping when mined (without _Silk Touch_)
-  - Fix _**Poplar** Chiseled Bookshelf_ variant having no correct mining tool (_Axe_)
+<a name="1.8.3"></a>
+#### 1.8.3[*](#footnote-*):
+- `26.4`: Update to <ins>26.4</ins>
 
-<h2><sub><sub><sup><ins>Download 1.8.2 + 26.3</ins>:</sup>&#x200A;
-<a title="Download (Modrinth):&#10;More Chiseled Bookshelf Variants 1.8.2 + 26.3" href="https://www.modrinth.com/mod/vkun3O1z/version/qhUp5KRa">
+<h2><sub><sub><sup><ins>Download 1.8.3 + 26.4</ins>:</sup>&#x200A;
+<a title="Download (Modrinth):&#10;More Chiseled Bookshelf Variants 1.8.3 + 26.4" href="https://www.modrinth.com/mod/vkun3O1z/version/33vYPAaF">
 <img width=26 src="https://img.shields.io/badge/-%20-%23032a?style=flat&logo=modrinth"></a>&#x200A;
-<a title="Download (Curseforge):&#10;1.8.2 + 26.3 - More Chiseled Bookshelf Variants" href="https://www.curseforge.com/minecraft/mc-mods/more-chiseled-bookshelf-variants/files/9395686">
+<a title="Download (Curseforge):&#10;1.8.3 + 26.4 - More Chiseled Bookshelf Variants" href="https://www.curseforge.com/minecraft/mc-mods/more-chiseled-bookshelf-variants/files/10320324">
 <img width=26 src="https://img.shields.io/badge/--%23302a?style=flat&logo=curseforge"></a>
 </sub></sub></h2>
 
